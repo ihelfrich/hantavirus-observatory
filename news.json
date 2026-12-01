@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-30T15:58:05.334873+00:00",
+  "generated_at": "2026-12-01T06:36:54.626570+00:00",
   "sources": [
+    "CIDRAP",
     "CDC EID",
     "OutbreakNewsToday",
-    "CIDRAP",
     "GDELT"
   ],
-  "count": 38,
+  "count": 40,
   "items": [
     {
       "time": "22:47",
@@ -19,6 +19,34 @@
       "lang": "en",
       "tags": [
         "OutbreakNewsToday"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-11-30",
+      "ts": "2026-11-30T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Effect of Commercial Pesticide Application on Backyard Populations of Blacklegged Ticks, Wisconsin, USA, 2023–2024",
+      "url": "https://wwwnc.cdc.gov/eid/article/32/14/26-1097_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-11-30",
+      "ts": "2026-11-30T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Rocky Mountain Spotted Fever and 20 Years of Public Health Intervention with Tribal Communities, Arizona, USA",
+      "url": "https://wwwnc.cdc.gov/eid/article/32/14/26-1120_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
       ],
       "live": true
     },
