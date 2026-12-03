@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T03:58:30.033049+00:00",
+  "generated_at": "2026-12-03T03:36:26.808036+00:00",
   "sources": [
     "CDC EID",
-    "OutbreakNewsToday",
     "CIDRAP",
+    "OutbreakNewsToday",
     "GDELT"
   ],
-  "count": 42,
+  "count": 43,
   "items": [
     {
       "time": "22:47",
@@ -19,6 +19,20 @@
       "lang": "en",
       "tags": [
         "OutbreakNewsToday"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-02",
+      "ts": "2026-12-02T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "County-Level Risk Estimation of Local Malaria Transmission, United States",
+      "url": "https://wwwnc.cdc.gov/eid/article/32/14/26-0939_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
       ],
       "live": true
     },
