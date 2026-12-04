@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T13:59:19.200937+00:00",
+  "generated_at": "2026-12-04T21:55:34.188102+00:00",
   "sources": [
     "OutbreakNewsToday",
     "CIDRAP",
     "CDC EID",
     "GDELT"
   ],
-  "count": 48,
+  "count": 49,
   "items": [
     {
       "time": "22:47",
@@ -19,6 +19,20 @@
       "lang": "en",
       "tags": [
         "OutbreakNewsToday"
+      ],
+      "live": true
+    },
+    {
+      "time": "17:41",
+      "date": "2026-12-04",
+      "ts": "2026-12-04T17:41:23+00:00",
+      "src": "CDC EID",
+      "head": "New Science, Collaborations, and Infrastructure to Prevent and Control Vector-Borne Diseases in the United States",
+      "url": "https://wwwnc.cdc.gov/eid/article/32/14/26-1646_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
       ],
       "live": true
     },
