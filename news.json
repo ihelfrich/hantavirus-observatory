@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T04:58:27.595586+00:00",
+  "generated_at": "2026-12-04T13:59:19.200937+00:00",
   "sources": [
+    "OutbreakNewsToday",
     "CIDRAP",
     "CDC EID",
-    "OutbreakNewsToday",
     "GDELT"
   ],
   "count": 48,
@@ -460,6 +460,21 @@
       "time": "—",
       "date": "",
       "ts": "",
+      "src": "Storm",
+      "head": "前鎮第一市場拆除引爆鼠患 ！ 老鼠竄入民宅 、 居民憂漢他病毒 陳麗娜要求衛生局長黃志中下台 | 徐炳文 | 地方新聞",
+      "url": "https://www.storm.mg/article/11186933",
+      "loc": "Madagascar",
+      "lang": "Chinese",
+      "tags": [
+        "Chinese",
+        "Madagascar"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
       "src": "WHEC",
       "head": "Takeaways from AP interview with CDC Director Erica Schwartz",
       "url": "https://www.whec.com/ap-top-news/takeaways-from-ap-interview-with-cdc-director-erica-schwartz/",
@@ -678,21 +693,6 @@
       "tags": [
         "Turkish",
         "Turkey"
-      ],
-      "live": true
-    },
-    {
-      "time": "—",
-      "date": "",
-      "ts": "",
-      "src": "Webwire",
-      "head": "National Geographic Greenlights Three Documentary Projects With Extraordinary Access to the People at the Center of Turning Points in Modern History",
-      "url": "https://www.webwire.com/ViewPressRel.asp?aId=364440",
-      "loc": "United States",
-      "lang": "English",
-      "tags": [
-        "English",
-        "United States"
       ],
       "live": true
     }
