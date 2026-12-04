@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T03:36:26.808036+00:00",
+  "generated_at": "2026-12-04T04:58:27.595586+00:00",
   "sources": [
-    "CDC EID",
     "CIDRAP",
+    "CDC EID",
     "OutbreakNewsToday",
     "GDELT"
   ],
-  "count": 43,
+  "count": 48,
   "items": [
     {
       "time": "22:47",
@@ -19,6 +19,76 @@
       "lang": "en",
       "tags": [
         "OutbreakNewsToday"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-03",
+      "ts": "2026-12-03T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Reconstruction of Dengue Transmission Using Serologic and Age-Specific Case Data, American Samoa, 2007–2023",
+      "url": "https://wwwnc.cdc.gov/eid/article/32/14/26-1098_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-03",
+      "ts": "2026-12-03T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Tularemia Diagnoses Using Plasma Microbial Cell-Free DNA Sequencing, United States, 2018–2023",
+      "url": "https://wwwnc.cdc.gov/eid/article/32/14/26-1348_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-03",
+      "ts": "2026-12-03T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Data-Based Entomologic Thresholds for Spatially Targeted Adult Mosquito Control to Reduce Risk for West Nile Virus Disease, California, USA, 2006–2024",
+      "url": "https://wwwnc.cdc.gov/eid/article/32/14/26-1532_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-03",
+      "ts": "2026-12-03T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Public Health through the Lens of Mosquito",
+      "url": "https://wwwnc.cdc.gov/eid/article/32/14/ac-3214_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-03",
+      "ts": "2026-12-03T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Echinocandin-Resistant and Panresistant Candida auris Infections, United States, 2023–2024",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1369_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
       ],
       "live": true
     },
