@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T10:19:00.021463+00:00",
+  "generated_at": "2026-12-08T22:00:14.201901+00:00",
   "sources": [
     "OutbreakNewsToday",
-    "CDC EID",
     "CIDRAP",
+    "CDC EID",
     "GDELT"
   ],
-  "count": 49,
+  "count": 37,
   "items": [
     {
       "time": "22:47",
@@ -23,180 +23,12 @@
       "live": true
     },
     {
-      "time": "17:41",
-      "date": "2026-12-04",
-      "ts": "2026-12-04T17:41:23+00:00",
-      "src": "CDC EID",
-      "head": "New Science, Collaborations, and Infrastructure to Prevent and Control Vector-Borne Diseases in the United States",
-      "url": "https://wwwnc.cdc.gov/eid/article/32/14/26-1646_article",
-      "loc": "Atlanta",
-      "lang": "en",
-      "tags": [
-        "CDC EID"
-      ],
-      "live": true
-    },
-    {
-      "time": "05:00",
-      "date": "2026-12-03",
-      "ts": "2026-12-03T05:00:00+00:00",
-      "src": "CDC EID",
-      "head": "Reconstruction of Dengue Transmission Using Serologic and Age-Specific Case Data, American Samoa, 2007–2023",
-      "url": "https://wwwnc.cdc.gov/eid/article/32/14/26-1098_article",
-      "loc": "Atlanta",
-      "lang": "en",
-      "tags": [
-        "CDC EID"
-      ],
-      "live": true
-    },
-    {
-      "time": "05:00",
-      "date": "2026-12-03",
-      "ts": "2026-12-03T05:00:00+00:00",
-      "src": "CDC EID",
-      "head": "Tularemia Diagnoses Using Plasma Microbial Cell-Free DNA Sequencing, United States, 2018–2023",
-      "url": "https://wwwnc.cdc.gov/eid/article/32/14/26-1348_article",
-      "loc": "Atlanta",
-      "lang": "en",
-      "tags": [
-        "CDC EID"
-      ],
-      "live": true
-    },
-    {
-      "time": "05:00",
-      "date": "2026-12-03",
-      "ts": "2026-12-03T05:00:00+00:00",
-      "src": "CDC EID",
-      "head": "Data-Based Entomologic Thresholds for Spatially Targeted Adult Mosquito Control to Reduce Risk for West Nile Virus Disease, California, USA, 2006–2024",
-      "url": "https://wwwnc.cdc.gov/eid/article/32/14/26-1532_article",
-      "loc": "Atlanta",
-      "lang": "en",
-      "tags": [
-        "CDC EID"
-      ],
-      "live": true
-    },
-    {
-      "time": "05:00",
-      "date": "2026-12-03",
-      "ts": "2026-12-03T05:00:00+00:00",
-      "src": "CDC EID",
-      "head": "Public Health through the Lens of Mosquito",
-      "url": "https://wwwnc.cdc.gov/eid/article/32/14/ac-3214_article",
-      "loc": "Atlanta",
-      "lang": "en",
-      "tags": [
-        "CDC EID"
-      ],
-      "live": true
-    },
-    {
       "time": "05:00",
       "date": "2026-12-03",
       "ts": "2026-12-03T05:00:00+00:00",
       "src": "CDC EID",
       "head": "Echinocandin-Resistant and Panresistant Candida auris Infections, United States, 2023–2024",
       "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1369_article",
-      "loc": "Atlanta",
-      "lang": "en",
-      "tags": [
-        "CDC EID"
-      ],
-      "live": true
-    },
-    {
-      "time": "05:00",
-      "date": "2026-12-02",
-      "ts": "2026-12-02T05:00:00+00:00",
-      "src": "CDC EID",
-      "head": "County-Level Risk Estimation of Local Malaria Transmission, United States",
-      "url": "https://wwwnc.cdc.gov/eid/article/32/14/26-0939_article",
-      "loc": "Atlanta",
-      "lang": "en",
-      "tags": [
-        "CDC EID"
-      ],
-      "live": true
-    },
-    {
-      "time": "05:00",
-      "date": "2026-12-01",
-      "ts": "2026-12-01T05:00:00+00:00",
-      "src": "CDC EID",
-      "head": "Public Health Impact Evaluation of Vector-Borne Disease Centers of Excellence Program, United States, 2017–2022",
-      "url": "https://wwwnc.cdc.gov/eid/article/32/14/26-1799_article",
-      "loc": "Atlanta",
-      "lang": "en",
-      "tags": [
-        "CDC EID"
-      ],
-      "live": true
-    },
-    {
-      "time": "05:00",
-      "date": "2026-11-30",
-      "ts": "2026-11-30T05:00:00+00:00",
-      "src": "CDC EID",
-      "head": "Effect of Commercial Pesticide Application on Backyard Populations of Blacklegged Ticks, Wisconsin, USA, 2023–2024",
-      "url": "https://wwwnc.cdc.gov/eid/article/32/14/26-1097_article",
-      "loc": "Atlanta",
-      "lang": "en",
-      "tags": [
-        "CDC EID"
-      ],
-      "live": true
-    },
-    {
-      "time": "05:00",
-      "date": "2026-11-30",
-      "ts": "2026-11-30T05:00:00+00:00",
-      "src": "CDC EID",
-      "head": "Rocky Mountain Spotted Fever and 20 Years of Public Health Intervention with Tribal Communities, Arizona, USA",
-      "url": "https://wwwnc.cdc.gov/eid/article/32/14/26-1120_article",
-      "loc": "Atlanta",
-      "lang": "en",
-      "tags": [
-        "CDC EID"
-      ],
-      "live": true
-    },
-    {
-      "time": "18:52",
-      "date": "2026-11-19",
-      "ts": "2026-11-19T18:52:07+00:00",
-      "src": "CDC EID",
-      "head": "Borrelia duttonii",
-      "url": "https://wwwnc.cdc.gov/eid/article/32/14/26-0629_article",
-      "loc": "Atlanta",
-      "lang": "en",
-      "tags": [
-        "CDC EID"
-      ],
-      "live": true
-    },
-    {
-      "time": "05:00",
-      "date": "2026-11-19",
-      "ts": "2026-11-19T05:00:00+00:00",
-      "src": "CDC EID",
-      "head": "Transplant-Associated Ehrlichia ewingii Infection in Pediatric Liver Recipient, United States, 2023",
-      "url": "https://wwwnc.cdc.gov/eid/article/32/14/26-1060_article",
-      "loc": "Atlanta",
-      "lang": "en",
-      "tags": [
-        "CDC EID"
-      ],
-      "live": true
-    },
-    {
-      "time": "05:00",
-      "date": "2026-11-05",
-      "ts": "2026-11-05T05:00:00+00:00",
-      "src": "CDC EID",
-      "head": "Characteristics of and Clinical Criteria for Oropouche Virus Disease, United States, May 2024–January 2025",
-      "url": "https://wwwnc.cdc.gov/eid/article/32/14/25-1322_article",
       "loc": "Atlanta",
       "lang": "en",
       "tags": [
