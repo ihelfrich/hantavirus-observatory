@@ -1,13 +1,27 @@
 {
-  "generated_at": "2026-12-09T06:36:13.017397+00:00",
+  "generated_at": "2026-12-09T22:05:28.493063+00:00",
   "sources": [
+    "CDC EID",
     "CIDRAP",
     "OutbreakNewsToday",
-    "CDC EID",
     "GDELT"
   ],
-  "count": 24,
+  "count": 31,
   "items": [
+    {
+      "time": "05:00",
+      "date": "2026-12-09",
+      "ts": "2026-12-09T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Clinical Risk Score for Predicting Adverse Outcomes in Patients Hospitalized with Puumala Virus Infection, Austria, 2003–2024",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-0636_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
     {
       "time": "22:47",
       "date": "2026-07-02",
@@ -19,6 +33,90 @@
       "lang": "en",
       "tags": [
         "OutbreakNewsToday"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-09",
+      "ts": "2026-12-09T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Transfluthrin Resistance as Risk for Mosquitoborne Disease Control using Spatial Emanators",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-0783_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-09",
+      "ts": "2026-12-09T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Genomic Analysis of Environmental Burkholderia pseudomallei Hotspot as Source of Melioidosis Cluster, Vietnam",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-0867_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-09",
+      "ts": "2026-12-09T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Molecular and Serologic Evidence of Alphacoronavirus CCoV-HuPn-2018 in Patients with Pneumonia and Healthy Persons, Sarawak, Malaysia",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-0814_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-09",
+      "ts": "2026-12-09T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Feline Sporotrichosis Outbreak Associated with Veterinary Clinic, Ohio, USA, 2022–2024",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1063_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-09",
+      "ts": "2026-12-09T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Fatal Illness in Dog Infected with Orientia-Like Organism, Illinois, USA, 2025",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1554_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-09",
+      "ts": "2026-12-09T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Chikungunya Virus in Sylvatic Environment, Brazilian Amazon, 2018",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-0931_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
       ],
       "live": true
     },
