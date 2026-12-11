@@ -1,13 +1,27 @@
 {
-  "generated_at": "2026-12-10T10:37:29.967725+00:00",
+  "generated_at": "2026-12-11T04:09:01.900902+00:00",
   "sources": [
-    "CDC EID",
     "OutbreakNewsToday",
     "CIDRAP",
+    "CDC EID",
     "GDELT"
   ],
-  "count": 31,
+  "count": 37,
   "items": [
+    {
+      "time": "05:00",
+      "date": "2026-12-10",
+      "ts": "2026-12-10T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Detection and Genomic Characterization of Playa de Oro Orthohantavirus in Rodents, Mexico",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1260_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
     {
       "time": "05:00",
       "date": "2026-12-09",
@@ -33,6 +47,76 @@
       "lang": "en",
       "tags": [
         "OutbreakNewsToday"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-10",
+      "ts": "2026-12-10T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Emerging fks Mutations in Candida Fungus Outside Typical Hotspots, 2024",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1313_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-10",
+      "ts": "2026-12-10T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Chagas Disease Screening Implementation and Trypanosoma cruzi Infections, Washington, USA, 2017–2022",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-0833_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-10",
+      "ts": "2026-12-10T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Rapid and Portable Quantitative Reverse Transcription PCR for Bundibugyo ebolavirus Detection",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1526_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-10",
+      "ts": "2026-12-10T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Vibrio navarrensis Associated with Diarrheal Disease Outbreak, South Africa, 2024",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/25-1751_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-10",
+      "ts": "2026-12-10T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "In Memoriam: Clarence James Peters (1940–2026)",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1502_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
       ],
       "live": true
     },
