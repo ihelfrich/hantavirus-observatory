@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T21:13:21.612721+00:00",
+  "generated_at": "2026-12-12T11:19:43.804506+00:00",
   "sources": [
     "CDC EID",
-    "OutbreakNewsToday",
     "CIDRAP",
+    "OutbreakNewsToday",
     "GDELT"
   ],
-  "count": 37,
+  "count": 45,
   "items": [
     {
       "time": "05:00",
@@ -47,6 +47,118 @@
       "lang": "en",
       "tags": [
         "OutbreakNewsToday"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-11",
+      "ts": "2026-12-11T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Early Disease Activity Assessment in Patients with Alveolar Echinococcosis, Switzerland",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1051_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-11",
+      "ts": "2026-12-11T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Orthonairovirus tachengense and O. parahemorrhagiae Infections, Asia Minor, 2025",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1134_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-11",
+      "ts": "2026-12-11T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Vaccine-Derived Poliovirus Type 2 and Sabin Poliovirus Serotypes 1 and 3 in Wastewater, Ireland, 2022–2024",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-0624_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-11",
+      "ts": "2026-12-11T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Lower Pathogenicity but Similar Genital Shedding of Monkeypox Virus Clade Ib versus Zoonotic Clade Ia in Rodent Model, 2025",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/25-1895_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-11",
+      "ts": "2026-12-11T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Cluster of Powassan Virus Disease at Tertiary Care Center, New York, USA, 2025",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1058_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-11",
+      "ts": "2026-12-11T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Novel Orthonairovirus in Crocidurine Shrews, South Korea, 2022–2024",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1091_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-11",
+      "ts": "2026-12-11T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "In Memoriam: Frederick A. Murphy (1934–2026)",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1655_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-11",
+      "ts": "2026-12-11T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Torque Teno Virus",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/23-1182_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
       ],
       "live": true
     },
