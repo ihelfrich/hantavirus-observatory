@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T11:19:43.804506+00:00",
+  "generated_at": "2026-12-13T03:06:36.606189+00:00",
   "sources": [
     "CDC EID",
-    "CIDRAP",
     "OutbreakNewsToday",
+    "CIDRAP",
     "GDELT"
   ],
-  "count": 45,
+  "count": 44,
   "items": [
     {
       "time": "05:00",
@@ -600,6 +600,21 @@
       "time": "—",
       "date": "",
       "ts": "",
+      "src": "Habersefi",
+      "head": "Sayfa 1021 – Haber Şefi – Haberler – Güncel Haberler – Haber Sitesi",
+      "url": "https://habersefi.com/page/1021/",
+      "loc": "Turkey",
+      "lang": "Turkish",
+      "tags": [
+        "Turkish",
+        "Turkey"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
       "src": "Storm",
       "head": "前鎮第一市場拆除引爆鼠患 ！ 老鼠竄入民宅 、 居民憂漢他病毒 陳麗娜要求衛生局長黃志中下台 | 徐炳文 | 地方新聞",
       "url": "https://www.storm.mg/article/11186933",
@@ -608,36 +623,6 @@
       "tags": [
         "Chinese",
         "Madagascar"
-      ],
-      "live": true
-    },
-    {
-      "time": "—",
-      "date": "",
-      "ts": "",
-      "src": "WHEC",
-      "head": "Takeaways from AP interview with CDC Director Erica Schwartz",
-      "url": "https://www.whec.com/ap-top-news/takeaways-from-ap-interview-with-cdc-director-erica-schwartz/",
-      "loc": "United States",
-      "lang": "English",
-      "tags": [
-        "English",
-        "United States"
-      ],
-      "live": true
-    },
-    {
-      "time": "—",
-      "date": "",
-      "ts": "",
-      "src": "Habersefi",
-      "head": "Sayfa 967 – Haber Şefi – Haberler – Güncel Haberler – Haber Sitesi",
-      "url": "https://habersefi.com/page/967/",
-      "loc": "Turkey",
-      "lang": "Turkish",
-      "tags": [
-        "Turkish",
-        "Turkey"
       ],
       "live": true
     }
