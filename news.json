@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T12:50:24.747770+00:00",
+  "generated_at": "2026-12-16T21:31:37.932560+00:00",
   "sources": [
+    "CIDRAP",
     "CDC EID",
     "OutbreakNewsToday",
-    "CIDRAP",
     "GDELT"
   ],
-  "count": 37,
+  "count": 36,
   "items": [
     {
       "time": "05:00",
@@ -510,21 +510,6 @@
       "tags": [
         "Turkish",
         "Turkey"
-      ],
-      "live": true
-    },
-    {
-      "time": "—",
-      "date": "",
-      "ts": "",
-      "src": "Storm",
-      "head": "前鎮第一市場拆除引爆鼠患 ！ 老鼠竄入民宅 、 居民憂漢他病毒 陳麗娜要求衛生局長黃志中下台 | 徐炳文 | 地方新聞",
-      "url": "https://www.storm.mg/article/11186933",
-      "loc": "Madagascar",
-      "lang": "Chinese",
-      "tags": [
-        "Chinese",
-        "Madagascar"
       ],
       "live": true
     }
