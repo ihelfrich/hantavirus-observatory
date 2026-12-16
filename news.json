@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-15T05:29:06.132526+00:00",
+  "generated_at": "2026-12-16T01:28:34.971330+00:00",
   "sources": [
-    "CIDRAP",
     "OutbreakNewsToday",
     "CDC EID",
+    "CIDRAP",
     "GDELT"
   ],
-  "count": 47,
+  "count": 37,
   "items": [
     {
       "time": "05:00",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T05:00:00+00:00",
+      "date": "2026-12-15",
+      "ts": "2026-12-15T05:00:00+00:00",
       "src": "CDC EID",
-      "head": "Detection and Genomic Characterization of Novel Hantavirus in Dolphins, Australia",
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1028_article",
+      "head": "Identification of Novel Mammalborne Orthohantavirus and Mammarenavirus by Deep Metatranscriptomics, Kansas, USA",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1672_article",
       "loc": "Atlanta",
       "lang": "en",
       "tags": [
@@ -24,11 +24,11 @@
     },
     {
       "time": "05:00",
-      "date": "2026-12-10",
-      "ts": "2026-12-10T05:00:00+00:00",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T05:00:00+00:00",
       "src": "CDC EID",
-      "head": "Detection and Genomic Characterization of Playa de Oro Orthohantavirus in Rodents, Mexico",
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1260_article",
+      "head": "Detection and Genomic Characterization of Novel Hantavirus in Dolphins, Australia",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1028_article",
       "loc": "Atlanta",
       "lang": "en",
       "tags": [
@@ -47,6 +47,62 @@
       "lang": "en",
       "tags": [
         "OutbreakNewsToday"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-15",
+      "ts": "2026-12-15T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Differential Viral Etiologies of Skin Lesions during Mpox Outbreaks, Democratic Republic of the Congo, 2023–2024",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1119_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-15",
+      "ts": "2026-12-15T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Avian Influenza A(H7N7) Virus Pneumonia in Duck Farmer, Taiwan, 2026",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1574_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-15",
+      "ts": "2026-12-15T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Dermatophilosis Diagnostic Challenges and Potential Underrepresentation of 2026 Outbreak, the Netherlands (Response)",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-2239_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-15",
+      "ts": "2026-12-15T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "The Andean Cotopaxi Landscape and the Invisible Microbial Web",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/ac-3301_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
       ],
       "live": true
     },
@@ -153,6 +209,20 @@
       "date": "2026-12-14",
       "ts": "2026-12-14T05:00:00+00:00",
       "src": "CDC EID",
+      "head": "Perceptions of Facility Preparedness for Viral Hemorrhagic Fever, United States and Canada, 2025",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1875_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T05:00:00+00:00",
+      "src": "CDC EID",
       "head": "Vaccine Repurposing against Bundibugyo Virus",
       "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1256_article",
       "loc": "Atlanta",
@@ -169,20 +239,6 @@
       "src": "CDC EID",
       "head": "Dermatophilosis Diagnostic Challenges and Potential Underrepresentation of 2026 Outbreak, the Netherlands",
       "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1374_article",
-      "loc": "Atlanta",
-      "lang": "en",
-      "tags": [
-        "CDC EID"
-      ],
-      "live": true
-    },
-    {
-      "time": "05:00",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T05:00:00+00:00",
-      "src": "CDC EID",
-      "head": "Perceptions of Facility Preparedness for Viral Hemorrhagic Fever, United States and Canada, 2025",
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1875_article",
       "loc": "Atlanta",
       "lang": "en",
       "tags": [
@@ -317,62 +373,6 @@
       "live": true
     },
     {
-      "time": "05:00",
-      "date": "2026-12-10",
-      "ts": "2026-12-10T05:00:00+00:00",
-      "src": "CDC EID",
-      "head": "Chagas Disease Screening Implementation and Trypanosoma cruzi Infections, Washington, USA, 2017–2022",
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-0833_article",
-      "loc": "Atlanta",
-      "lang": "en",
-      "tags": [
-        "CDC EID"
-      ],
-      "live": true
-    },
-    {
-      "time": "05:00",
-      "date": "2026-12-10",
-      "ts": "2026-12-10T05:00:00+00:00",
-      "src": "CDC EID",
-      "head": "Rapid and Portable Quantitative Reverse Transcription PCR for Bundibugyo ebolavirus Detection",
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1526_article",
-      "loc": "Atlanta",
-      "lang": "en",
-      "tags": [
-        "CDC EID"
-      ],
-      "live": true
-    },
-    {
-      "time": "05:00",
-      "date": "2026-12-10",
-      "ts": "2026-12-10T05:00:00+00:00",
-      "src": "CDC EID",
-      "head": "Vibrio navarrensis Associated with Diarrheal Disease Outbreak, South Africa, 2024",
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/25-1751_article",
-      "loc": "Atlanta",
-      "lang": "en",
-      "tags": [
-        "CDC EID"
-      ],
-      "live": true
-    },
-    {
-      "time": "05:00",
-      "date": "2026-12-10",
-      "ts": "2026-12-10T05:00:00+00:00",
-      "src": "CDC EID",
-      "head": "In Memoriam: Clarence James Peters (1940–2026)",
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1502_article",
-      "loc": "Atlanta",
-      "lang": "en",
-      "tags": [
-        "CDC EID"
-      ],
-      "live": true
-    },
-    {
       "time": "08:08",
       "date": "2026-07-30",
       "ts": "2026-07-30T08:08:22+00:00",
@@ -495,146 +495,6 @@
       "lang": "en",
       "tags": [
         "OutbreakNewsToday"
-      ],
-      "live": true
-    },
-    {
-      "time": "22:31",
-      "date": "2022-11-22",
-      "ts": "2022-11-22T22:31:20+00:00",
-      "src": "CIDRAP",
-      "head": "Remdesivir, steroids tied to better COVID hospital outcomes",
-      "url": "https://www.cidrap.umn.edu/covid-19/remdesivir-steroids-tied-better-covid-hospital-outcomes",
-      "loc": "Minnesota",
-      "lang": "en",
-      "tags": [
-        "CIDRAP"
-      ],
-      "live": true
-    },
-    {
-      "time": "18:37",
-      "date": "2021-10-12",
-      "ts": "2021-10-12T18:37:27+00:00",
-      "src": "CIDRAP",
-      "head": "News Scan for Oct 12, 2021",
-      "url": "https://www.cidrap.umn.edu/news-scan-oct-12-2021",
-      "loc": "Minnesota",
-      "lang": "en",
-      "tags": [
-        "CIDRAP"
-      ],
-      "live": true
-    },
-    {
-      "time": "19:50",
-      "date": "2021-04-06",
-      "ts": "2021-04-06T19:50:34+00:00",
-      "src": "CIDRAP",
-      "head": "COVID-19 Scan for Apr 06, 2021",
-      "url": "https://www.cidrap.umn.edu/covid-19-scan-apr-06-2021",
-      "loc": "Minnesota",
-      "lang": "en",
-      "tags": [
-        "CIDRAP"
-      ],
-      "live": true
-    },
-    {
-      "time": "19:50",
-      "date": "2020-09-02",
-      "ts": "2020-09-02T19:50:08+00:00",
-      "src": "CIDRAP",
-      "head": "News Scan for Sep 02, 2020",
-      "url": "https://www.cidrap.umn.edu/measles/news-scan-sep-02-2020",
-      "loc": "Minnesota",
-      "lang": "en",
-      "tags": [
-        "CIDRAP"
-      ],
-      "live": true
-    },
-    {
-      "time": "20:17",
-      "date": "2020-04-02",
-      "ts": "2020-04-02T20:17:45+00:00",
-      "src": "CIDRAP",
-      "head": "News Scan for Apr 02, 2020",
-      "url": "https://www.cidrap.umn.edu/dengue/news-scan-apr-02-2020",
-      "loc": "Minnesota",
-      "lang": "en",
-      "tags": [
-        "CIDRAP"
-      ],
-      "live": true
-    },
-    {
-      "time": "20:15",
-      "date": "2020-04-02",
-      "ts": "2020-04-02T20:15:55+00:00",
-      "src": "CIDRAP",
-      "head": "Stewardship / Resistance Scan for Apr 02, 2020",
-      "url": "https://www.cidrap.umn.edu/antimicrobial-stewardship/stewardship-resistance-scan-apr-02-2020",
-      "loc": "Minnesota",
-      "lang": "en",
-      "tags": [
-        "CIDRAP"
-      ],
-      "live": true
-    },
-    {
-      "time": "20:27",
-      "date": "2019-08-30",
-      "ts": "2019-08-30T20:27:54+00:00",
-      "src": "CIDRAP",
-      "head": "Stewardship / Resistance Scan for Aug 30, 2019",
-      "url": "https://www.cidrap.umn.edu/antimicrobial-stewardship/stewardship-resistance-scan-aug-30-2019",
-      "loc": "Minnesota",
-      "lang": "en",
-      "tags": [
-        "CIDRAP"
-      ],
-      "live": true
-    },
-    {
-      "time": "21:19",
-      "date": "2019-03-18",
-      "ts": "2019-03-18T21:19:23+00:00",
-      "src": "CIDRAP",
-      "head": "Stewardship / Resistance Scan for Mar 18, 2019",
-      "url": "https://www.cidrap.umn.edu/antimicrobial-stewardship/stewardship-resistance-scan-mar-18-2019",
-      "loc": "Minnesota",
-      "lang": "en",
-      "tags": [
-        "CIDRAP"
-      ],
-      "live": true
-    },
-    {
-      "time": "21:03",
-      "date": "2019-03-13",
-      "ts": "2019-03-13T21:03:15+00:00",
-      "src": "CIDRAP",
-      "head": "Antibiotics before miscarriage surgery not tied to fewer infections",
-      "url": "https://www.cidrap.umn.edu/antimicrobial-stewardship/antibiotics-miscarriage-surgery-not-tied-fewer-infections",
-      "loc": "Minnesota",
-      "lang": "en",
-      "tags": [
-        "CIDRAP"
-      ],
-      "live": true
-    },
-    {
-      "time": "22:01",
-      "date": "2018-03-19",
-      "ts": "2018-03-19T22:01:15+00:00",
-      "src": "CIDRAP",
-      "head": "Study: Non-antibiotic drugs affect gut bacteria, could promote resistance",
-      "url": "https://www.cidrap.umn.edu/antimicrobial-stewardship/study-non-antibiotic-drugs-affect-gut-bacteria-could-promote-resistance",
-      "loc": "Minnesota",
-      "lang": "en",
-      "tags": [
-        "CIDRAP"
       ],
       "live": true
     },
