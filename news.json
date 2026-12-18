@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T10:43:00.832753+00:00",
+  "generated_at": "2026-12-18T16:36:53.468541+00:00",
   "sources": [
     "CDC EID",
-    "OutbreakNewsToday",
     "CIDRAP",
+    "OutbreakNewsToday",
     "GDELT"
   ],
   "count": 36,
@@ -47,6 +47,20 @@
       "lang": "en",
       "tags": [
         "OutbreakNewsToday"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-18",
+      "ts": "2026-12-18T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Expansion of Panton-Valentine Leukocidin–Negative ST953-IV MRSA, Australia, 2022–2023",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/2/26-1497_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
       ],
       "live": true
     },
@@ -139,8 +153,8 @@
       "date": "2026-12-14",
       "ts": "2026-12-14T05:00:00+00:00",
       "src": "CDC EID",
-      "head": "High Symptomatic Chikungunya Attack Rate during 2024–2025 Outbreak, Réunion Island, France",
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/25-1460_article",
+      "head": "High Community Seroreactivity to Ebola and Crimean-Congo Hemorrhagic Fever Viruses, Uganda",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1037_article",
       "loc": "Atlanta",
       "lang": "en",
       "tags": [
@@ -153,8 +167,8 @@
       "date": "2026-12-14",
       "ts": "2026-12-14T05:00:00+00:00",
       "src": "CDC EID",
-      "head": "High Community Seroreactivity to Ebola and Crimean-Congo Hemorrhagic Fever Viruses, Uganda",
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1037_article",
+      "head": "High Symptomatic Chikungunya Attack Rate during 2024–2025 Outbreak, Réunion Island, France",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/25-1460_article",
       "loc": "Atlanta",
       "lang": "en",
       "tags": [
@@ -181,8 +195,8 @@
       "date": "2026-12-14",
       "ts": "2026-12-14T05:00:00+00:00",
       "src": "CDC EID",
-      "head": "Mycobacterium conceptionense Bacteremia in Immunocompromised Host with Synovial Sarcoma, China, 2024",
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1092_article",
+      "head": "Genomic Evidence of Sustained Mayaro Virus Transmission in Roraima, Brazil, 2023–2025",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-0606_article",
       "loc": "Atlanta",
       "lang": "en",
       "tags": [
@@ -195,8 +209,8 @@
       "date": "2026-12-14",
       "ts": "2026-12-14T05:00:00+00:00",
       "src": "CDC EID",
-      "head": "Genomic Evidence of Sustained Mayaro Virus Transmission in Roraima, Brazil, 2023–2025",
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-0606_article",
+      "head": "Mycobacterium conceptionense Bacteremia in Immunocompromised Host with Synovial Sarcoma, China, 2024",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1092_article",
       "loc": "Atlanta",
       "lang": "en",
       "tags": [
@@ -265,8 +279,8 @@
       "date": "2026-12-11",
       "ts": "2026-12-11T05:00:00+00:00",
       "src": "CDC EID",
-      "head": "Orthonairovirus tachengense and O. parahemorrhagiae Infections, Asia Minor, 2025",
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1134_article",
+      "head": "Cluster of Powassan Virus Disease at Tertiary Care Center, New York, USA, 2025",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1058_article",
       "loc": "Atlanta",
       "lang": "en",
       "tags": [
@@ -293,36 +307,36 @@
       "date": "2026-12-11",
       "ts": "2026-12-11T05:00:00+00:00",
       "src": "CDC EID",
-      "head": "Lower Pathogenicity but Similar Genital Shedding of Monkeypox Virus Clade Ib versus Zoonotic Clade Ia in Rodent Model, 2025",
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/25-1895_article",
-      "loc": "Atlanta",
-      "lang": "en",
-      "tags": [
-        "CDC EID"
-      ],
-      "live": true
-    },
-    {
-      "time": "05:00",
-      "date": "2026-12-11",
-      "ts": "2026-12-11T05:00:00+00:00",
-      "src": "CDC EID",
-      "head": "Cluster of Powassan Virus Disease at Tertiary Care Center, New York, USA, 2025",
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1058_article",
-      "loc": "Atlanta",
-      "lang": "en",
-      "tags": [
-        "CDC EID"
-      ],
-      "live": true
-    },
-    {
-      "time": "05:00",
-      "date": "2026-12-11",
-      "ts": "2026-12-11T05:00:00+00:00",
-      "src": "CDC EID",
       "head": "Novel Orthonairovirus in Crocidurine Shrews, South Korea, 2022–2024",
       "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1091_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-11",
+      "ts": "2026-12-11T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Orthonairovirus tachengense and O. parahemorrhagiae Infections, Asia Minor, 2025",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1134_article",
+      "loc": "Atlanta",
+      "lang": "en",
+      "tags": [
+        "CDC EID"
+      ],
+      "live": true
+    },
+    {
+      "time": "05:00",
+      "date": "2026-12-11",
+      "ts": "2026-12-11T05:00:00+00:00",
+      "src": "CDC EID",
+      "head": "Lower Pathogenicity but Similar Genital Shedding of Monkeypox Virus Clade Ib versus Zoonotic Clade Ia in Rodent Model, 2025",
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/25-1895_article",
       "loc": "Atlanta",
       "lang": "en",
       "tags": [
@@ -351,20 +365,6 @@
       "src": "CDC EID",
       "head": "Torque Teno Virus",
       "url": "https://wwwnc.cdc.gov/eid/article/33/1/23-1182_article",
-      "loc": "Atlanta",
-      "lang": "en",
-      "tags": [
-        "CDC EID"
-      ],
-      "live": true
-    },
-    {
-      "time": "05:00",
-      "date": "2026-12-10",
-      "ts": "2026-12-10T05:00:00+00:00",
-      "src": "CDC EID",
-      "head": "Emerging fks Mutations in Candida Fungus Outside Typical Hotspots, 2024",
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1313_article",
       "loc": "Atlanta",
       "lang": "en",
       "tags": [
