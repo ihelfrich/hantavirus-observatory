@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T15:13:20.724259+00:00",
+  "generated_at": "2026-12-22T20:57:45.612636+00:00",
   "sources": [
     "OutbreakNewsToday",
     "CDC EID",
     "CIDRAP",
     "GDELT"
   ],
-  "count": 12,
+  "count": 13,
   "items": [
     {
       "time": "22:47",
@@ -159,6 +159,21 @@
       "lang": "en",
       "tags": [
         "OutbreakNewsToday"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
+      "src": "Habersefi",
+      "head": "Sayfa 1053 – Haber Şefi – Haberler – Güncel Haberler – Haber Sitesi",
+      "url": "https://habersefi.com/page/1053/",
+      "loc": "Turkey",
+      "lang": "Turkish",
+      "tags": [
+        "Turkish",
+        "Turkey"
       ],
       "live": true
     },
