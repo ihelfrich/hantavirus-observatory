@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T15:49:47.183441+00:00",
+  "generated_at": "2026-12-24T21:01:33.423652+00:00",
   "sources": [
-    "CIDRAP",
     "OutbreakNewsToday",
     "CDC EID",
+    "CIDRAP",
     "GDELT"
   ],
   "count": 13,
@@ -166,14 +166,14 @@
       "time": "—",
       "date": "",
       "ts": "",
-      "src": "Habersefi",
-      "head": "Sayfa 1053 – Haber Şefi – Haberler – Güncel Haberler – Haber Sitesi",
-      "url": "https://habersefi.com/page/1053/",
-      "loc": "Turkey",
-      "lang": "Turkish",
+      "src": "Infectioncontroltoday",
+      "head": "ICT Yearly Rounds 2026 : The IPU Debate , Vaccine Policy , Measles , Ebola , and More",
+      "url": "https://www.infectioncontroltoday.com/view/ict-yearly-rounds-2026-ipu-debate-vaccine-policy-measles-ebola-more",
+      "loc": "United States",
+      "lang": "English",
       "tags": [
-        "Turkish",
-        "Turkey"
+        "English",
+        "United States"
       ],
       "live": true
     },
@@ -182,8 +182,8 @@
       "date": "",
       "ts": "",
       "src": "Habersefi",
-      "head": "Sayfa 1021 – Haber Şefi – Haberler – Güncel Haberler – Haber Sitesi",
-      "url": "https://habersefi.com/page/1021/",
+      "head": "Sayfa 1053 – Haber Şefi – Haberler – Güncel Haberler – Haber Sitesi",
+      "url": "https://habersefi.com/page/1053/",
       "loc": "Turkey",
       "lang": "Turkish",
       "tags": [
