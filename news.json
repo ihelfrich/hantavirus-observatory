@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T16:14:53.005648+00:00",
+  "generated_at": "2026-12-25T21:26:19.731806+00:00",
   "sources": [
     "CIDRAP",
     "OutbreakNewsToday",
     "CDC EID",
     "GDELT"
   ],
-  "count": 13,
+  "count": 14,
   "items": [
     {
       "time": "22:47",
@@ -159,6 +159,21 @@
       "lang": "en",
       "tags": [
         "OutbreakNewsToday"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
+      "src": "Esquire",
+      "head": "Trump Attempt to Stake His Claim on a Historic Washington , D . C ., Building Is Failing ! It a Christmas Miracle ! ",
+      "url": "https://www.esquire.com/news-politics/politics/a74784663/trump-red-cross-building-sale-failure/",
+      "loc": "United States",
+      "lang": "English",
+      "tags": [
+        "English",
+        "United States"
       ],
       "live": true
     },
