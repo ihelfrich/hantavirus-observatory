@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T21:48:30.618589+00:00",
+  "generated_at": "2027-01-01T02:27:48.940821+00:00",
   "sources": [
-    "CIDRAP",
-    "OutbreakNewsToday",
     "CDC EID",
+    "OutbreakNewsToday",
+    "CIDRAP",
     "GDELT"
   ],
-  "count": 15,
+  "count": 36,
   "items": [
     {
       "time": "22:47",
@@ -19,6 +19,261 @@
       "lang": "en",
       "tags": [
         "OutbreakNewsToday"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
+      "src": "Foxreno",
+      "head": "Top news searches of 2026 : election results , hantavirus and Iran lead the list",
+      "url": "https://foxreno.com/news/nation-world/top-news-searches-of-2026-election-results-hantavirus-and-iran-lead-the-list-guthrie-nancy-silver-midterms-blue-wave-illness-outbreak-price-war",
+      "loc": "United States",
+      "lang": "English",
+      "tags": [
+        "English",
+        "United States"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
+      "src": "Foxrochester",
+      "head": "Top news searches of 2026 : election results , hantavirus and Iran lead the list",
+      "url": "https://foxrochester.com/news/nation-world/top-news-searches-of-2026-election-results-hantavirus-and-iran-lead-the-list-guthrie-nancy-silver-midterms-blue-wave-illness-outbreak-price-war",
+      "loc": "United States",
+      "lang": "English",
+      "tags": [
+        "English",
+        "United States"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
+      "src": "KATV",
+      "head": "Top news searches of 2026 : election results , hantavirus and Iran lead the list",
+      "url": "https://katv.com/news/nation-world/top-news-searches-of-2026-election-results-hantavirus-and-iran-lead-the-list-guthrie-nancy-silver-midterms-blue-wave-illness-outbreak-price-war",
+      "loc": "United States",
+      "lang": "English",
+      "tags": [
+        "English",
+        "United States"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
+      "src": "WGME",
+      "head": "Top news searches of 2026 : election results , hantavirus and Iran lead the list",
+      "url": "https://wgme.com/news/nation-world/top-news-searches-of-2026-election-results-hantavirus-and-iran-lead-the-list-guthrie-nancy-silver-midterms-blue-wave-illness-outbreak-price-war",
+      "loc": "United States",
+      "lang": "English",
+      "tags": [
+        "English",
+        "United States"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
+      "src": "KCBY",
+      "head": "Top news searches of 2026 : election results , hantavirus and Iran lead the list",
+      "url": "https://kcby.com/news/nation-world/top-news-searches-of-2026-election-results-hantavirus-and-iran-lead-the-list-guthrie-nancy-silver-midterms-blue-wave-illness-outbreak-price-war",
+      "loc": "United States",
+      "lang": "English",
+      "tags": [
+        "English",
+        "United States"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
+      "src": "WJLA",
+      "head": "Top news searches of 2026 : election results , hantavirus and Iran lead the list",
+      "url": "https://wjla.com/news/nation-world/top-news-searches-of-2026-election-results-hantavirus-and-iran-lead-the-list-guthrie-nancy-silver-midterms-blue-wave-illness-outbreak-price-war",
+      "loc": "United States",
+      "lang": "English",
+      "tags": [
+        "English",
+        "United States"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
+      "src": "WCYB",
+      "head": "Top news searches of 2026 : election results , hantavirus and Iran lead the list",
+      "url": "https://wcyb.com/news/nation-world/top-news-searches-of-2026-election-results-hantavirus-and-iran-lead-the-list-guthrie-nancy-silver-midterms-blue-wave-illness-outbreak-price-war",
+      "loc": "United States",
+      "lang": "English",
+      "tags": [
+        "English",
+        "United States"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
+      "src": "Cbs2Iowa",
+      "head": "Top news searches of 2026 : election results , hantavirus and Iran lead the list",
+      "url": "https://cbs2iowa.com/news/nation-world/top-news-searches-of-2026-election-results-hantavirus-and-iran-lead-the-list-guthrie-nancy-silver-midterms-blue-wave-illness-outbreak-price-war",
+      "loc": "United States",
+      "lang": "English",
+      "tags": [
+        "English",
+        "United States"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
+      "src": "Abc6Onyourside",
+      "head": "Top news searches of 2026 : election results , hantavirus and Iran lead the list",
+      "url": "https://abc6onyourside.com/news/nation-world/top-news-searches-of-2026-election-results-hantavirus-and-iran-lead-the-list-guthrie-nancy-silver-midterms-blue-wave-illness-outbreak-price-war",
+      "loc": "United States",
+      "lang": "English",
+      "tags": [
+        "English",
+        "United States"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
+      "src": "Turnto10",
+      "head": "Top news searches of 2026 : election results , hantavirus and Iran lead the list",
+      "url": "https://turnto10.com/news/nation-world/top-news-searches-of-2026-election-results-hantavirus-and-iran-lead-the-list-guthrie-nancy-silver-midterms-blue-wave-illness-outbreak-price-war",
+      "loc": "United States",
+      "lang": "English",
+      "tags": [
+        "English",
+        "United States"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
+      "src": "KTUL",
+      "head": "Top news searches of 2026 : election results , hantavirus and Iran lead the list",
+      "url": "https://ktul.com/news/nation-world/top-news-searches-of-2026-election-results-hantavirus-and-iran-lead-the-list-guthrie-nancy-silver-midterms-blue-wave-illness-outbreak-price-war",
+      "loc": "United States",
+      "lang": "English",
+      "tags": [
+        "English",
+        "United States"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
+      "src": "Foxsanantonio",
+      "head": "Top news searches of 2026 : election results , hantavirus and Iran lead the list",
+      "url": "https://foxsanantonio.com/news/nation-world/top-news-searches-of-2026-election-results-hantavirus-and-iran-lead-the-list-guthrie-nancy-silver-midterms-blue-wave-illness-outbreak-price-war",
+      "loc": "United States",
+      "lang": "English",
+      "tags": [
+        "English",
+        "United States"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
+      "src": "News4Sanantonio",
+      "head": "Top news searches of 2026 : election results , hantavirus and Iran lead the list",
+      "url": "https://news4sanantonio.com/news/nation-world/top-news-searches-of-2026-election-results-hantavirus-and-iran-lead-the-list-guthrie-nancy-silver-midterms-blue-wave-illness-outbreak-price-war",
+      "loc": "United States",
+      "lang": "English",
+      "tags": [
+        "English",
+        "United States"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
+      "src": "WACH",
+      "head": "Top news searches of 2026 : election results , hantavirus and Iran lead the list",
+      "url": "https://wach.com/news/nation-world/top-news-searches-of-2026-election-results-hantavirus-and-iran-lead-the-list-guthrie-nancy-silver-midterms-blue-wave-illness-outbreak-price-war",
+      "loc": "United States",
+      "lang": "English",
+      "tags": [
+        "English",
+        "United States"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
+      "src": "Komonews",
+      "head": "Top news searches of 2026 : election results , hantavirus and Iran lead the list",
+      "url": "https://komonews.com/news/nation-world/top-news-searches-of-2026-election-results-hantavirus-and-iran-lead-the-list-guthrie-nancy-silver-midterms-blue-wave-illness-outbreak-price-war",
+      "loc": "United States",
+      "lang": "English",
+      "tags": [
+        "English",
+        "United States"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
+      "src": "WPDE",
+      "head": "Top news searches of 2026 : election results , hantavirus and Iran lead the list",
+      "url": "https://wpde.com/news/nation-world/top-news-searches-of-2026-election-results-hantavirus-and-iran-lead-the-list-guthrie-nancy-silver-midterms-blue-wave-illness-outbreak-price-war",
+      "loc": "United States",
+      "lang": "English",
+      "tags": [
+        "English",
+        "United States"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
+      "src": "WSBT",
+      "head": "Top news searches of 2026 : election results , hantavirus and Iran lead the list",
+      "url": "https://wsbt.com/news/nation-world/top-news-searches-of-2026-election-results-hantavirus-and-iran-lead-the-list-guthrie-nancy-silver-midterms-blue-wave-illness-outbreak-price-war",
+      "loc": "United States",
+      "lang": "English",
+      "tags": [
+        "English",
+        "United States"
       ],
       "live": true
     },
@@ -166,9 +421,24 @@
       "time": "—",
       "date": "",
       "ts": "",
+      "src": "Krcrtv",
+      "head": "Redding Chico Eureka",
+      "url": "https://krcrtv.com/news/nation-world/top-news-searches-of-2026-election-results-hantavirus-and-iran-lead-the-list-guthrie-nancy-silver-midterms-blue-wave-illness-outbreak-price-war",
+      "loc": "United States",
+      "lang": "English",
+      "tags": [
+        "English",
+        "United States"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
       "src": "Habersefi",
-      "head": "Sayfa 1075 – Haber Şefi – Haberler – Güncel Haberler – Haber Sitesi",
-      "url": "https://habersefi.com/page/1075/",
+      "head": "Sayfa 1090 – Haber Şefi – Haberler – Güncel Haberler – Haber Sitesi",
+      "url": "https://habersefi.com/page/1090/",
       "loc": "Turkey",
       "lang": "Turkish",
       "tags": [
@@ -181,14 +451,14 @@
       "time": "—",
       "date": "",
       "ts": "",
-      "src": "Esquire",
-      "head": "Trump Attempt to Stake His Claim on a Historic Washington , D . C ., Building Is Failing ! It a Christmas Miracle ! ",
-      "url": "https://www.esquire.com/news-politics/politics/a74784663/trump-red-cross-building-sale-failure/",
-      "loc": "United States",
-      "lang": "English",
+      "src": "Habersefi",
+      "head": "Sayfa 1089 – Haber Şefi – Haberler – Güncel Haberler – Haber Sitesi",
+      "url": "https://habersefi.com/page/1089/",
+      "loc": "Turkey",
+      "lang": "Turkish",
       "tags": [
-        "English",
-        "United States"
+        "Turkish",
+        "Turkey"
       ],
       "live": true
     },
@@ -196,14 +466,44 @@
       "time": "—",
       "date": "",
       "ts": "",
-      "src": "Infectioncontroltoday",
-      "head": "ICT Yearly Rounds 2026 : The IPU Debate , Vaccine Policy , Measles , Ebola , and More",
-      "url": "https://www.infectioncontroltoday.com/view/ict-yearly-rounds-2026-ipu-debate-vaccine-policy-measles-ebola-more",
-      "loc": "United States",
+      "src": "Milliyet",
+      "head": "Türkiyede 2026 böyle geçti ! Bir yılın hafızalara kazınan gelişmeleri",
+      "url": "https://www.milliyet.com.tr/gundem/live-turkiyede-2026-boyle-gecti-bir-yilin-hafizalara-kazinan-gelismeleri-7835331",
+      "loc": "Turkey",
+      "lang": "Turkish",
+      "tags": [
+        "Turkish",
+        "Turkey"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
+      "src": "Ntvbd",
+      "head": "প্রাকৃতিক দুর্যোগ ও সংক্রামক রোগে বিপর্যস্ত বিশ্ব , কেমন গেল ২০২৬ ? ",
+      "url": "https://www.ntvbd.com/world/news-1860785",
+      "loc": "Bangladesh",
+      "lang": "Bengali",
+      "tags": [
+        "Bengali",
+        "Bangladesh"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
+      "src": "Calgarysun",
+      "head": "The year that was : People and events that shaped 2026",
+      "url": "https://calgarysun.com/news/2026-top-headlines-and-news-of-the-year/",
+      "loc": "Canada",
       "lang": "English",
       "tags": [
         "English",
-        "United States"
+        "Canada"
       ],
       "live": true
     },
@@ -212,8 +512,23 @@
       "date": "",
       "ts": "",
       "src": "Habersefi",
-      "head": "Sayfa 1053 – Haber Şefi – Haberler – Güncel Haberler – Haber Sitesi",
-      "url": "https://habersefi.com/page/1053/",
+      "head": "Sayfa 1088 – Haber Şefi – Haberler – Güncel Haberler – Haber Sitesi",
+      "url": "https://habersefi.com/page/1088/",
+      "loc": "Turkey",
+      "lang": "Turkish",
+      "tags": [
+        "Turkish",
+        "Turkey"
+      ],
+      "live": true
+    },
+    {
+      "time": "—",
+      "date": "",
+      "ts": "",
+      "src": "Habersefi",
+      "head": "Sayfa 1087 – Haber Şefi – Haberler – Güncel Haberler – Haber Sitesi",
+      "url": "https://habersefi.com/page/1087/",
       "loc": "Turkey",
       "lang": "Turkish",
       "tags": [
