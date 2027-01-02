@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T23:57:31.469848+00:00",
+  "generated_at": "2027-01-02T05:31:56.961329+00:00",
   "sources": [
-    "OutbreakNewsToday",
-    "CDC EID",
     "CIDRAP",
+    "CDC EID",
+    "OutbreakNewsToday",
     "GDELT"
   ],
   "count": 36,
